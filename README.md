@@ -6,7 +6,7 @@
 🧠 Currently working on EEG signal processing & multimodal pipelines.  
 🌱 Learning: Next.js & TypeScript  
 💼 Portfolio: [julianaabril.dev](https://julianaabril.dev)  
-📫 Contact: juliana.abril@example.com  
+📫 Contact: nicoleabril2002@gmail.com - nicole.abrilc@ucuenca.edu.ec
 
 ### 🛠️ Tech Stack
 React | Node.js | Express | MongoDB | Tailwind | Git | Python | MNE | Airflow
