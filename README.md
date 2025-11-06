@@ -4,7 +4,7 @@
 💡 Passionate about building clean, user-friendly web apps and learning new technologies.
 
 🧠 Currently working on EEG signal processing & multimodal pipelines.  
-🌱 Learning: Next.js & TypeScript  
+🌱 Learning: Nest.js & TypeScript  
 💼 Portfolio: [julianaabril.dev](https://julianaabril.dev)  
 📫 Contact: nicoleabril2002@gmail.com - nicole.abrilc@ucuenca.edu.ec
 
